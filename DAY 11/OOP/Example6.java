@@ -7,12 +7,12 @@ class AddStudentForm extends JFrame{
 		setTitle("Add Student Form");
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setLocationRelativeTo(null);
-		
+		//-------------------------------------------------------------------------
 		JLabel l1 = new JLabel("Add Student Form");
 		l1.setFont(new Font("",1,25));
 		l1.setHorizontalAlignment(JLabel.CENTER);
 		add("North",l1);
-		
+		//---------------------------------------------------------------------
 		JPanel p1=new JPanel(new FlowLayout(FlowLayout.RIGHT));
 		JButton btnAdd=new JButton("Add Student");
 		btnAdd.setFont(new Font("",1,20));	
@@ -21,7 +21,7 @@ class AddStudentForm extends JFrame{
 		btnCancel.setFont(new Font("",1,20));	
 		p1.add(btnCancel);
 		add("South",p1);
-		
+		//----------------------------------------------------------------
 		
 		JPanel labelPanel=new JPanel(new GridLayout(4,1,5,5));
 		JLabel lblId=new JLabel("Student Id");
@@ -41,19 +41,33 @@ class AddStudentForm extends JFrame{
 		labelPanel.add(lblDbmsMarks);
 		add("West", labelPanel);
 
+		//-----------------------------------------------------------------
 		JPanel textPanel=new JPanel(new GridLayout(4,1));
 		JTextField txtId=new JTextField(4);
 		txtId.setFont(new Font("",1,20));
-		textPanel.add(txtId);
+		JPanel idTextPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
+		idTextPanel.add(txtId);
+		textPanel.add(idTextPanel);
+
 		JTextField txtName=new JTextField(8);
 		txtName.setFont(new Font("",1,20));
-		textPanel.add(txtName);
+		JPanel nameTextPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
+		nameTextPanel.add(txtName);
+		textPanel.add(nameTextPanel);
+
+
 		JTextField txtPrfMarks=new JTextField(3);
 		txtPrfMarks.setFont(new Font("",1,20));
-		textPanel.add(txtPrfMarks);
+		JPanel PrfMarksTxtPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
+		PrfMarksTxtPanel.add(txtPrfMarks);
+		textPanel.add(PrfMarksTxtPanel);
+
+
 		JTextField txtDbmsMarks=new JTextField(3);
 		txtDbmsMarks.setFont(new Font("",1,20));
-		textPanel.add(txtDbmsMarks);
+		JPanel DbmsMarksTxtPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
+		DbmsMarksTxtPanel.add(txtDbmsMarks);
+		textPanel.add(DbmsMarksTxtPanel);
 		add("Center",textPanel);
 
 		
