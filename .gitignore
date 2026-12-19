@@ -1,0 +1,10 @@
+# NetBeans build output and private settings
+**/nbproject/private/
+**/build/
+
+# Office / draw.io temp files
+~$*
+*.dtmp
+
+# Daily commit helper (local only)
+.daily-commit/
