@@ -8,3 +8,4 @@
 
 # Daily commit helper (local only)
 .daily-commit/
+.claude/settings.local.json
